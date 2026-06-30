@@ -1,4 +1,4 @@
-{% set version = "0.4.1" %}
+{% set version = "0.4.2" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/teal.logger_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/teal.logger/teal.logger_{{ version }}.tar.gz
-  sha256: 54116b49e9adb091896d61e3a42d04ccf90bd7161fc8430df1db383738965681
+  sha256: 7e09c1ea63d67d9239e06354faa8a67116aef24100ad86d7d9dc2b8fa001a587
 
 build:
   number: 0
