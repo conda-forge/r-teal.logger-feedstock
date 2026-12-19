@@ -3,7 +3,7 @@
 
 package:
   name: r-teal.logger
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7e09c1ea63d67d9239e06354faa8a67116aef24100ad86d7d9dc2b8fa001a587
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
